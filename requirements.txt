@@ -1,0 +1,5 @@
+psycopg2-binary==2.9.10
+python-telegram-bot==20.8
+yt-dlp>=2025.8.27
+pytz>=2023.3
+telegram==0.0.1

@@ -1,0 +1,18 @@
+services:
+  - type: worker
+    name: youtube-downloader-bot
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: TZ
+        value: UTC
+      - key: PYTHONUNBUFFERED
+        value: "1"
+    scaling:
+      minInstances: 1
+      maxInstances: 1
+    plan: starter
